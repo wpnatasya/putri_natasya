@@ -1,0 +1,37 @@
+body
+{
+	background-color: lightpink;
+}
+h1
+{
+	color: deeppink;
+	background-color: darkseagreen;
+	border: 3px dotteed deeppink;
+	font-family: Verdana;
+}
+h3
+{
+	color: deeppink;
+	background-color: darkseagreen;
+	font-family: Papyrus;
+	text-align: center;
+}
+p
+{
+	color: deeppink;
+	text-align: right;
+}
+table, tr, td, th
+{
+	border: 3px solid deeppink;
+	border-collapse: collapse;
+}
+th
+{
+	background-color: darkseagreen;
+	color: deeppink;
+}
+tr : hover 
+{
+	background-color: darkseagreen;
+}

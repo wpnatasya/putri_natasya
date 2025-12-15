@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML Javascripts Exercise</title>
+</head>
+<body>
+
+	<p id="content1">Welcome to my page</p>
+
+	<button type="button" onclick='document.getElementById("content1").innerHTML="I love to learn web design"'>Click Me</button>
+
+	<p id="stail">Hello! Welcome to Faculty of Information Management</p>
+
+	<script>
+		function myStyle()
+		{
+			document.getElementById("stail").style.fontSize="25px";
+			document.getElementById("stail").style.color="blue";
+			document.getElementById("stail").style.fontFamily="Courier New"
+			document.getElementById("stail").style.backgroundColor="yellow"
+		}
+	</script>
+
+	<button type="button" onclick="myStyle()">Click Me</button><br>
+	<br>
+
+	<script>
+		function mygambar(q)
+		{
+			var pict;
+			if (q==1)
+			{
+				pict="image/ballerina.jpg"
+			}
+			else
+			{
+				pict="image/makeup.jpg"
+			}
+			document.getElementById('gambar').
+				src=pict;
+		}
+	</script>
+
+
+
+
+	<img src="image/ballerina.jpg" width="200" height="250" id="gambar">
+
+	<p>
+		<button type="button" onclick="mygambar(1)">Gambar A</button>
+		<button type="button" onclick="mygambar(2)">Gambar B</button>
+	</p>
+
+	<script>
+		{
+			alert("Assalamualaikum \nSelamat datang ke kelas IMS456 \nSemoga kita beroleh ilmu bermanfaat")
+		}
+	</script>
+	<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.760549881145!2d101.70904712497116!3d3.1577114468176504!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc37d12d669c1f%3A0x9e3afdd17c8a9056!2sPetronas%20Twin%20Towers!5e0!3m2!1sen!2smy!4v1765281829893!5m2!1sen!2smy" width="200" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</body>
+</html>
